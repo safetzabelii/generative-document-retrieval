@@ -1,0 +1,28 @@
+{
+  "audit": {
+    "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/qwen_semantic_training/20261208T200637_440635Z/document_pass_003",
+    "teacher_directory": "/home/safet.zabeli/generative-document-retrieval/results/teacher_semantic_train_scores/20261209T014511_300132Z",
+    "training_queries": 2000,
+    "candidate_pairs_audited": {
+      "all_pairs": 9900000,
+      "equal_grade_excluded": 1234,
+      "involves_unjudged_excluded": 9847019,
+      "agrees_with_strict_grade": 581,
+      "unjudged_above_positive_excluded": 50673,
+      "contradicts_grade_excluded": 478,
+      "teacher_score_tie_excluded": 15
+    },
+    "eligible_pairs": 581,
+    "eligible_queries": 300,
+    "policy": "Only teacher preferences agreeing with two explicit, unequal relevance grades. No unjudged or equal-grade pair is a training preference.",
+    "mapping_sha256": "f69c4e6564daf7ea26863b0d7c0b3fe3eca3aaae5fa4c0dd09c4d92edbcc2405",
+    "teacher_scores_sha256": "85606ed54d408f2c8ebf85f855d4256d18fede9d068d9d070efa9c9fbb02c47e",
+    "train_queries_sha256": "ef2bee5f64c782b695494ad8003f29d0e45913746bfe59bc7701651a67918386",
+    "train_qrels_sha256": "16a3d4660874283aaf0cf6f2dbac5c6c785fc2e978d1b8a955bb44fac10ec8d2",
+    "pairs_sha256": "a55ab2546cab892ee04b5b55afa9c9f6326ffc050bb152e4cee223aa4690fad7",
+    "study_used": false,
+    "test_used": false,
+    "ready_for_pilot": true,
+    "limitation": "Conservative teacher filtered graded pair experiment, not exact DGR."
+  }
+}

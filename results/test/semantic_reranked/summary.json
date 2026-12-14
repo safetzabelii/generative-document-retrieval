@@ -1,0 +1,28 @@
+{
+  "teacher": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "identifier_scheme": "hierarchical_kmeans_v1",
+  "mapping_sha256": "f69c4e6564daf7ea26863b0d7c0b3fe3eca3aaae5fa4c0dd09c4d92edbcc2405",
+  "evaluation_split": "Test",
+  "queries": 250,
+  "candidates_per_query": 100,
+  "qwen_metrics": {
+    "nDCG@10": 0.11082218908243995,
+    "MRR@10": 0.10357777777777778,
+    "Recall@100": 0.3361428571428572
+  },
+  "teacher_metrics": {
+    "nDCG@10": 0.23096673167021944,
+    "MRR@10": 0.2346142857142857,
+    "Recall@100": 0.3361428571428572
+  },
+  "queries_with_higher_teacher_ndcg": 59,
+  "queries_with_lower_teacher_ndcg": 14,
+  "queries_with_equal_ndcg": 177,
+  "model_parameters_changed": false,
+  "candidate_run_sha256": "4d1d9352bc4c573940de4c23ee189239f43bb45706b6cb4e5c7fd624ea7915b0",
+  "test_queries_used": true,
+  "test_queries_used_for_training": false,
+  "method": "semantic-ID Qwen retrieval followed by cross-encoder reranking; no distillation",
+  "results_directory": "/home/safet.zabeli/generative-document-retrieval/results/teacher_semantic_test/20261209T030855_211581Z",
+  "limitations": "Test evaluation after earlier-model Test inspection; semantic pipeline selected on Study. No model training performed. Teacher pretrained on MS MARCO, not the course collection. Teacher sees title and abstract with a different token budget from Qwen. Unjudged papers are treated as nonrelevant. Qwen and teacher scores are not directly comparable. No claim that this teacher is stronger than Qwen."
+}

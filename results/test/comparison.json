@@ -1,0 +1,37 @@
+[
+  {
+    "system": "bm25_title_abstract",
+    "nDCG@10": 0.34338907057132373,
+    "MRR@10": 0.34295238095238095,
+    "Recall@100": 0.546647619047619,
+    "source": "test/bm25_title_abstract/run.tsv"
+  },
+  {
+    "system": "bm25_full_text",
+    "nDCG@10": 0.5361030168964529,
+    "MRR@10": 0.5398095238095239,
+    "Recall@100": 0.7426952380952381,
+    "source": "test/bm25_full_text/run.tsv"
+  },
+  {
+    "system": "qwen_selected",
+    "nDCG@10": 0.06887589618063222,
+    "MRR@10": 0.06734920634920635,
+    "Recall@100": 0.1295,
+    "source": "test/qwen_selected/run.tsv"
+  },
+  {
+    "system": "semantic_selected",
+    "nDCG@10": 0.11082218908243995,
+    "MRR@10": 0.10357777777777778,
+    "Recall@100": 0.3361428571428572,
+    "source": "test/semantic_selected/run.tsv"
+  },
+  {
+    "system": "semantic_reranked",
+    "nDCG@10": 0.23096673167021944,
+    "MRR@10": 0.2346142857142857,
+    "Recall@100": 0.3361428571428572,
+    "source": "test/semantic_reranked/teacher_run.tsv"
+  }
+]

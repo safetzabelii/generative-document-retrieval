@@ -1,0 +1,22 @@
+{
+  "teacher": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "evaluation_split": "Study",
+  "queries": 250,
+  "candidates_per_query": 100,
+  "qwen_metrics": {
+    "nDCG@10": 0.08444181672748567,
+    "MRR@10": 0.08827777777777777,
+    "Recall@100": 0.1356
+  },
+  "teacher_metrics": {
+    "nDCG@10": 0.10345671436432667,
+    "MRR@10": 0.11133333333333333,
+    "Recall@100": 0.1356
+  },
+  "queries_with_higher_teacher_ndcg": 17,
+  "queries_with_lower_teacher_ndcg": 8,
+  "queries_with_equal_ndcg": 225,
+  "model_parameters_changed": false,
+  "results_directory": "/home/safet.zabeli/generative-document-retrieval/results/teacher_study/20261129T235158_312360Z",
+  "limitations": "Study development evaluation; no model training performed. Teacher pretrained on MS MARCO, not the course collection. Teacher sees title and abstract with a different token budget from Qwen. Unjudged papers are treated as nonrelevant. Qwen and teacher scores are not directly comparable. No claim that this teacher is stronger than Qwen."
+}

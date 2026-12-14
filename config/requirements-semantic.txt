@@ -1,0 +1,2 @@
+# Additional dependency; existing torch/transformers environment is reused.
+scikit-learn==1.9.1

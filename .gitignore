@@ -1,4 +1,20 @@
-data/
+/data/
 .venv/
 __pycache__/
 .DS_Store
+artifacts/
+checkpoints/
+huggingface/
+project_snapshot_*/
+project_snapshot_*.zip
+*.pyc
+
+archive/
+
+# Keep the recorded paper runs. Local reproductions are generated on demand.
+/results/*/
+!/results/study/
+!/results/test/
+!/results/analysis/
+/results/study/comparison.json
+/results/analysis/final/

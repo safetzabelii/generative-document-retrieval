@@ -1,0 +1,68 @@
+{
+  "original_id_qwen": {
+    "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/qwen_full_training/20261129T032408_310875Z/document_pass_003",
+    "candidate_papers": 34308,
+    "beam_width": 100,
+    "content_token_limit": 128,
+    "seed": 42,
+    "groups": {
+      "documents_with_query_supervision": {
+        "cases": 50,
+        "Hits@1": 0.0,
+        "Hits@10": 0.0,
+        "Hits@100": 0.0
+      },
+      "documents_without_query_supervision": {
+        "cases": 50,
+        "Hits@1": 0.0,
+        "Hits@10": 0.0,
+        "Hits@100": 0.02
+      }
+    },
+    "note": "Training-document diagnostic using original indexing inputs. Approximate beam search over all valid collection IDs. No Study/Test queries used and no model parameters changed."
+  },
+  "document_only": {
+    "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/qwen_document_only/20261129T144935_120626Z/document_pass_006",
+    "candidate_papers": 34308,
+    "beam_width": 100,
+    "content_token_limit": 128,
+    "seed": 42,
+    "groups": {
+      "documents_with_query_supervision": {
+        "cases": 50,
+        "Hits@1": 0.08,
+        "Hits@10": 0.26,
+        "Hits@100": 0.54
+      },
+      "documents_without_query_supervision": {
+        "cases": 50,
+        "Hits@1": 0.06,
+        "Hits@10": 0.12,
+        "Hits@100": 0.44
+      }
+    },
+    "note": "Training-document diagnostic using original indexing inputs. Approximate beam search over all valid collection IDs. No Study/Test queries used and no model parameters changed."
+  },
+  "joint_recovery": {
+    "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/qwen_joint_recovery/20261129T175332_495507Z/document_pass_007",
+    "candidate_papers": 34308,
+    "beam_width": 100,
+    "content_token_limit": 128,
+    "seed": 42,
+    "groups": {
+      "documents_with_query_supervision": {
+        "cases": 50,
+        "Hits@1": 0.34,
+        "Hits@10": 0.68,
+        "Hits@100": 0.96
+      },
+      "documents_without_query_supervision": {
+        "cases": 50,
+        "Hits@1": 0.16,
+        "Hits@10": 0.58,
+        "Hits@100": 0.76
+      }
+    },
+    "note": "Training-document diagnostic using original indexing inputs. Approximate beam search over all valid collection IDs. No Study/Test queries used and no model parameters changed."
+  }
+}

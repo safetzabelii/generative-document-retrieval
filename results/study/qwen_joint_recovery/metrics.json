@@ -1,0 +1,53 @@
+{
+  "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/qwen_joint_recovery/20261129T175332_495507Z/document_pass_007",
+  "model": "Qwen/Qwen3-0.6B",
+  "collection_papers": 34308,
+  "queries_evaluated": 250,
+  "full_study_evaluation": true,
+  "metrics": {
+    "nDCG@10": 0.07215633087439789,
+    "MRR@10": 0.0695,
+    "Recall@100": 0.12346666666666667
+  },
+  "by_training_coverage": {
+    "all_relevant_papers_supervised": {
+      "queries": 98,
+      "metrics": {
+        "nDCG@10": 0.18297238330688734,
+        "MRR@10": 0.17559523809523808,
+        "Recall@100": 0.29081632653061223
+      }
+    },
+    "no_relevant_papers_supervised": {
+      "queries": 130,
+      "metrics": {
+        "nDCG@10": 0.0,
+        "MRR@10": 0.0,
+        "Recall@100": 0.007692307692307693
+      }
+    },
+    "some_relevant_papers_supervised": {
+      "queries": 22,
+      "metrics": {
+        "nDCG@10": 0.004899507023841406,
+        "MRR@10": 0.007575757575757575,
+        "Recall@100": 0.062121212121212126
+      }
+    }
+  },
+  "mean_retrieval_seconds": 1.1656307424921541,
+  "peak_allocated_gpu_gib": 5.78497314453125,
+  "content_token_limit": 128,
+  "dtype": "float32",
+  "beam_width": 100,
+  "results_per_query": 100,
+  "length_penalty": 0.0,
+  "renormalize_logits": false,
+  "ndcg_gain": "linear",
+  "binary_relevance_threshold": 1,
+  "unjudged_documents": "treated as nonrelevant",
+  "torch_version": "2.14.0+cu126",
+  "transformers_version": "5.20.2",
+  "test_queries_used": false,
+  "note": "Approximate beam search restricted to valid paper IDs. Training qrels are used only for coverage analysis. No model parameters changed."
+}
