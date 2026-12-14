@@ -1,0 +1,52 @@
+{
+  "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/t5_small_full/20261117T181418_971070Z/epoch_003",
+  "collection_papers": 34308,
+  "queries_evaluated": 250,
+  "full_study_evaluation": true,
+  "metrics": {
+    "nDCG@10": 0.0040711302432239966,
+    "MRR@10": 0.0028,
+    "Recall@100": 0.03133333333333333
+  },
+  "by_training_coverage": {
+    "no_relevant_papers_supervised": {
+      "queries": 130,
+      "metrics": {
+        "nDCG@10": 0.0,
+        "MRR@10": 0.0,
+        "Recall@100": 0.0
+      }
+    },
+    "all_relevant_papers_supervised": {
+      "queries": 98,
+      "metrics": {
+        "nDCG@10": 0.010385536334755094,
+        "MRR@10": 0.007142857142857143,
+        "Recall@100": 0.07482993197278912
+      }
+    },
+    "some_relevant_papers_supervised": {
+      "queries": 22,
+      "metrics": {
+        "nDCG@10": 0.0,
+        "MRR@10": 0.0,
+        "Recall@100": 0.022727272727272728
+      }
+    }
+  },
+  "mean_retrieval_seconds": 0.08087383639113978,
+  "peak_allocated_gpu_gib": 0.6177916526794434,
+  "torch_version": "2.14.0+cu126",
+  "transformers_version": "5.20.2",
+  "max_input_tokens": 128,
+  "beam_width": 100,
+  "results_per_query": 100,
+  "length_penalty": 0.0,
+  "renormalize_logits": false,
+  "decoding": "beam search restricted to valid paper IDs",
+  "ndcg_gain": "linear",
+  "binary_relevance_threshold": 1,
+  "unjudged_documents": "treated as nonrelevant",
+  "test_queries_used": false,
+  "note": "Beam search is approximate. Constrained decoding is an adaptation, not an exact reproduction of DSI."
+}

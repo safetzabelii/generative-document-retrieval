@@ -1,0 +1,60 @@
+{
+  "checkpoint": "/mnt/netstore1_home/safet.zabeli/generative-document-retrieval/checkpoints/qwen_semantic_training/20261208T200637_440635Z/document_pass_003",
+  "model": "Qwen/Qwen3-0.6B",
+  "identifier_scheme": "hierarchical_kmeans_v1",
+  "mapping_sha256": "f69c4e6564daf7ea26863b0d7c0b3fe3eca3aaae5fa4c0dd09c4d92edbcc2405",
+  "collection_papers": 34308,
+  "queries_evaluated": 250,
+  "full_test_evaluation": true,
+  "metrics": {
+    "nDCG@10": 0.11082218908243995,
+    "MRR@10": 0.10357777777777778,
+    "Recall@100": 0.3361428571428572
+  },
+  "by_training_coverage": {
+    "all_relevant_papers_supervised": {
+      "queries": 85,
+      "metrics": {
+        "nDCG@10": 0.26518370231907423,
+        "MRR@10": 0.24274509803921568,
+        "Recall@100": 0.5745098039215687
+      }
+    },
+    "no_relevant_papers_supervised": {
+      "queries": 136,
+      "metrics": {
+        "nDCG@10": 0.01608205243966669,
+        "MRR@10": 0.009640522875816994,
+        "Recall@100": 0.19756652661064428
+      }
+    },
+    "some_relevant_papers_supervised": {
+      "queries": 29,
+      "metrics": {
+        "nDCG@10": 0.1026818428170348,
+        "MRR@10": 0.13620689655172413,
+        "Recall@100": 0.2873563218390805
+      }
+    }
+  },
+  "mean_retrieval_seconds": 1.0408106138529256,
+  "peak_allocated_gpu_gib": 5.222452163696289,
+  "content_token_limit": 128,
+  "dtype": "float32",
+  "beam_width": 100,
+  "results_per_query": 100,
+  "length_penalty": 0.0,
+  "renormalize_logits": false,
+  "ndcg_gain": "linear",
+  "binary_relevance_threshold": 1,
+  "unjudged_documents": "treated as nonrelevant",
+  "torch_version": "2.14.0+cu126",
+  "transformers_version": "5.20.2",
+  "evaluation_split": "Test",
+  "test_queries_used": true,
+  "test_queries_used_for_training": false,
+  "test_topics_sha256": "88d750b85a2d74c784cb5afa69b3ba12524e9f00438b70b38c0f7cff1bd760ba",
+  "test_qrels_sha256": "07bc8c5da7a543adff0c59c39a64122f74aab2ddac575387777db151817943a4",
+  "evaluation_context": "Semantic extension developed after earlier-model Test results were inspected; selected using Study.",
+  "note": "Approximate beam search restricted to valid paper IDs. Training qrels are used only for coverage analysis. No model parameters changed."
+}

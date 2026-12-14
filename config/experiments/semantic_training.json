@@ -1,0 +1,62 @@
+{
+  "config": {
+    "identifier_scheme": "hierarchical_kmeans_v1",
+    "mapping_sha256": "f69c4e6564daf7ea26863b0d7c0b3fe3eca3aaae5fa4c0dd09c4d92edbcc2405",
+    "model": "Qwen/Qwen3-0.6B",
+    "seed": 42,
+    "documents": 34308,
+    "query_paper_examples": 3174,
+    "documents_per_batch": 6,
+    "queries_per_batch": 2,
+    "content_token_limit": 128,
+    "learning_rate": 1e-05,
+    "dtype": "float32",
+    "thinking_enabled": false,
+    "loss_scope": "target ID and end token only",
+    "loss_reduction": "mean over all unmasked target tokens",
+    "document_data_sha256": "a08ec4eb6984a4a8c6900238aa4f8d15ee29f9f8f350f1bf0bb07a039caa36b0",
+    "query_data_sha256": "7c3521b6b46fe41073ea69f2584e5dd5cca071fb27ba6b23a1dd3325c34c021a",
+    "torch_version": "2.14.0+cu126",
+    "transformers_version": "5.20.2",
+    "study_used": false,
+    "test_used": false
+  },
+  "pass_reports": [
+    {
+      "completed_document_passes": 1,
+      "global_step": 5718,
+      "document_loss_per_target_token": 0.8474133281108599,
+      "query_loss_per_target_token": 0.8483261001646708,
+      "training_seconds_excluding_save": 3411.040490943007,
+      "peak_allocated_gpu_gib": 15.903516292572021,
+      "checkpoint": "/home/safet.zabeli/netstore1/generative-document-retrieval/checkpoints/qwen_semantic_training/20261208T200637_440635Z/document_pass_001"
+    },
+    {
+      "completed_document_passes": 2,
+      "global_step": 11436,
+      "document_loss_per_target_token": 0.6525469636018623,
+      "query_loss_per_target_token": 0.35565127162460586,
+      "training_seconds_excluding_save": 3410.300966913812,
+      "peak_allocated_gpu_gib": 15.903516292572021,
+      "checkpoint": "/home/safet.zabeli/netstore1/generative-document-retrieval/checkpoints/qwen_semantic_training/20261208T200637_440635Z/document_pass_002"
+    },
+    {
+      "completed_document_passes": 3,
+      "global_step": 17154,
+      "document_loss_per_target_token": 0.5437335936264917,
+      "query_loss_per_target_token": 0.1767854238496444,
+      "training_seconds_excluding_save": 3411.067972613033,
+      "peak_allocated_gpu_gib": 15.903516292572021,
+      "checkpoint": "/home/safet.zabeli/netstore1/generative-document-retrieval/checkpoints/qwen_semantic_training/20261208T200637_440635Z/document_pass_003"
+    }
+  ],
+  "summary": {
+    "model": "Qwen/Qwen3-0.6B",
+    "completed_document_passes": 3,
+    "global_step": 17154,
+    "last_checkpoint": "/home/safet.zabeli/netstore1/generative-document-retrieval/checkpoints/qwen_semantic_training/20261208T200637_440635Z/document_pass_003",
+    "results_directory": "/home/safet.zabeli/generative-document-retrieval/results/qwen_semantic_training/20261208T200637_440635Z",
+    "retrieval_evaluated": false,
+    "note": "Separate losses are training mode token averages, not retrieval accuracy. No Study or Test queries used."
+  }
+}

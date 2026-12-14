@@ -1,0 +1,27 @@
+{
+  "system": "SQLite FTS5 BM25",
+  "experiment": "full_text",
+  "python_version": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "sqlite_version": "3.50.4",
+  "documents": 34308,
+  "queries": 250,
+  "fields": [
+    "title",
+    "abstract",
+    "paragraphs"
+  ],
+  "paragraph_deduplication": "Exact text after whitespace normalization; includes title and abstract",
+  "tokenizer": "unicode61",
+  "stemming": false,
+  "stopword_removal": false,
+  "k1": 1.2,
+  "b": 0.75,
+  "ndcg_gain": "linear",
+  "binary_relevance_threshold": 1,
+  "unjudged_documents": "treated as nonrelevant",
+  "metrics": {
+    "nDCG@10": 0.5342337027531514,
+    "MRR@10": 0.5279920634920635,
+    "Recall@100": 0.7789333333333333
+  }
+}
